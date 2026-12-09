@@ -1,0 +1,8 @@
+*.csv
+*.cab
+*.intunewin
+.env
+*.pfx
+*.pem
+*.key
+.DS_Store

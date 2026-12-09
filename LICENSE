@@ -1,0 +1,11 @@
+This repository uses two licenses.
+
+1. CODE is licensed under the MIT License (see LICENSE-MIT).
+   Code means: PowerShell snippets inside Markdown code blocks, files under scripts/,
+   .github/workflows/, and .claude/ command files.
+
+2. WRITTEN CONTENT is licensed under Creative Commons Attribution 4.0 International
+   (CC BY 4.0), see LICENSE-CC-BY-4.0.txt or https://creativecommons.org/licenses/by/4.0/.
+   Content means: the Markdown prose, tables, checklists, prompts and glossary.
+   When you reuse or adapt it, credit "Eric Liu / awesome-endpoint-ai", link to the license,
+   and say what you changed.
